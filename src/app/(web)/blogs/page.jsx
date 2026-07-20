@@ -3,5 +3,10 @@ export const metadata = {
     description: "Blogs Page",
 }
 export default function BlogsPage() {
-  return <div>Blogs Page</div>;
+  return (
+      <main>
+          <h1>Blogs Page</h1>
+      </main>
+
+  );
 }
