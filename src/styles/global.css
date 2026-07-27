@@ -1,5 +1,14 @@
 @import "tailwindcss";
+@source "../components";
 
 @theme{
     --color-primary: #24ACEB;
+    --color-secondary: #ffffff;
+    --color-author: #334155;
+    --color-date: #64748B;
+    --color-subtitile: #64748B;
+    --color-detail: #475569;
+    --color-read-more: #F8FAFC;
+    --color-node: #10B981;
+    --color-ui: #F59E0B;
 }

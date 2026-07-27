@@ -1,3 +1,10 @@
+import Image from "next/image";
+
 export default function Logo() {
-    return <div className="font-bold text-3xl">DevDiary</div>;
+    return (
+        <div className="font-bold text-3xl flex items-center gap-2">
+            <Image src="/images/LogoSVG.svg" width={40} height={40} alt="logo"/>
+            <span>DevDiary</span>
+        </div>
+    );
 }

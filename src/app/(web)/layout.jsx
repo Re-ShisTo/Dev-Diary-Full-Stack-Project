@@ -4,7 +4,7 @@ export default function WebLayout({children}) {
   return (
       <div>
           <WebHeader/>
-          <div className="max-w-7xl mx-auto">
+          <div className="mx-auto max-w-360">
               {children}
           </div>
       </div>
