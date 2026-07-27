@@ -12,3 +12,7 @@
     --color-node: #10B981;
     --color-ui: #F59E0B;
 }
+
+/* Hides the Next.js dev overlay indicator */
+[data-nextjs-toast-errors-parent],
+nextjs-portal {     display: none !important; }

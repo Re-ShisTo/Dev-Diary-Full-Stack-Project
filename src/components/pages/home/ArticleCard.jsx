@@ -17,7 +17,7 @@ export default function ArticleCard({image, title, author, date, description}) {
                         <p className="text-[14px] text-detail pt-3 line-clamp-2">
                             {description}
                         </p>
-                        <div className="flex items-center justify-center gap-2 h-11 bg-read-more mt-5 mb-5">
+                        <div className="flex items-center justify-center gap-2 h-11 rounded-lg cursor-pointer bg-read-more mt-5 mb-5 hover:border border-primary hover:text-primary">
                             <span className="text-[16px] font-bold">Read More</span>
                             <BsBoxArrowRight className="w-5 h-5"/>
                         </div>
