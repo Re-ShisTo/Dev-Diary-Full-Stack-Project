@@ -1,3 +1,3 @@
 export default function DashboardLayout({ children }) {
-  return <div>Dashboard Layout</div>;
+  return <div className="min-h-screen bg-read-more">{children}</div>;
 }

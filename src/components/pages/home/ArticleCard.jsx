@@ -3,7 +3,7 @@ import { BsBoxArrowRight } from "react-icons/bs";
 
 export default function ArticleCard({image, title, author, date, description}) {
     return (
-                <div className="w-95.5 border border-[#E2E8F0] overflow-hidden rounded-tr-2xl rounded-tl-2xl">
+                <div className="w-95.5 border border-border overflow-hidden rounded-tr-2xl rounded-tl-2xl">
                     <div className="relative h-52">
                         <Image src={image} alt="card" fill className="object-fill"/>
                         <span className="relative w-14 h-6 bg-primary text-white rounded-lg left-2 top-2 px-2" >React</span>
