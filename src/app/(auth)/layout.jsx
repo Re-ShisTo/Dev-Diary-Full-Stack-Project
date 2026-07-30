@@ -1,3 +1,7 @@
-export default function AuthLayout() {
-  return <div>Auth Layout</div>;
+export default function AuthLayout({children}){
+    return (
+        <div>
+            {children}
+        </div>
+    );
 }
