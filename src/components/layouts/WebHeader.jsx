@@ -1,6 +1,10 @@
 import Logo from "@/components/shared/logo";
 import Link from "next/link";
 import Button from "@/components/ui/Button";
+import { IoDocumentText } from "react-icons/io5";
+import { FaHome } from "react-icons/fa";
+import { MdArticle } from "react-icons/md";
+
 
 export default function WebHeader({ variant }) {
   if (variant === "before") {
@@ -18,13 +22,16 @@ export default function WebHeader({ variant }) {
       <nav className="w-full px-10 flex justify-between h-full items-center">
         <Logo />
         <ul className="flex gap-30 items-center text-xl">
-          <li>
+          <li className="flex gap-2 items-center">
+            <FaHome />
             <Link href="/">Home</Link>
           </li>
-          <li>
+          <li className="flex gap-2 items-center">
+            <MdArticle />
             <Link href="/blogs">Blogs</Link>
           </li>
-          <li>
+          <li className="flex gap-2 items-center">
+            <IoDocumentText />
             <Link href="/about">About</Link>
           </li>
         </ul>

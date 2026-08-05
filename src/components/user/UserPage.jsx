@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState, useMemo } from "react";
-import Link from "next/link";
 import {
     LayoutDashboard,
     Users,
@@ -9,16 +8,14 @@ import {
     BarChart2,
     Settings,
     Search,
-    UserPlus,
-    Bell,
     Pencil,
     UserCheck,
     Trash2,
     TrendingUp,
     ShieldCheck,
     UserCheck2,
-    LogOut,
 } from "lucide-react";
+import AdminNav from "@/components/admin/admin-nav/AdminNav";
 
 const NAV_ITEMS = [
     { label: "Dashboard", href: "/admin/dashboard", icon: LayoutDashboard },
@@ -89,25 +86,7 @@ export default function UserManagementPage() {
 
     return (
             <div className="flex flex-1 flex-col">
-                {/* Top Header */}
-                <header className="flex h-16 items-center justify-between border-b border-slate-200 bg-white px-8">
-                    <h2 className="text-base font-bold text-slate-800">
-                        User Management
-                    </h2>
-
-                    <div className="flex items-center gap-4">
-                        <div className="relative flex items-center">
-                            <Bell className="h-5 w-5 text-slate-400 cursor-pointer hover:text-slate-600" />
-                            <span className="absolute -top-0.5 -right-0.5 h-2 w-2 rounded-full bg-red-500" />
-                        </div>
-
-                        <button className="flex items-center gap-2 rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-[#1d97d2] transition">
-                            <UserPlus className="h-4 w-4" />
-                            Invite User
-                        </button>
-                    </div>
-                </header>
-
+                <AdminNav variant="noSearch"/>
                 {/* Main Content */}
                 <main className="flex-1 p-8">
                     <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">

@@ -1,3 +1,5 @@
+import Blogs from "@/components/pages/blogs/Blogs";
+
 export const metadata = {
     title: "Dev Diary - Blogs",
     description: "Blogs Page",
@@ -5,7 +7,7 @@ export const metadata = {
 export default function BlogsPage() {
   return (
       <main>
-          <h1>Blogs Page</h1>
+          <Blogs/>
       </main>
 
   );
